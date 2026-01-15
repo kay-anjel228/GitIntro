@@ -10,7 +10,10 @@ namespace GitIntro
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, world!");
+            Console.WriteLine("Как вас зовут?");
+            string name = Console.ReadLine();
+            Console.WriteLine($"Hello, {name}!");
+            Console.WriteLine($"Время: {DateTime.Now}");
         }
     }
 }
