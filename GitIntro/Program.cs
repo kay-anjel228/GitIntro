@@ -13,7 +13,9 @@ namespace GitIntro
             Console.WriteLine("Как вас зовут?");
             string name = Console.ReadLine();
             Console.WriteLine("Приятно познакомиться!");
-            Console.WriteLine($"Привет, {name}!");
+            Console.WriteLine("Ваша фамилия?");
+            string surname = Console.ReadLine();
+            Console.WriteLine($"Привет, {name}{surname}!");
             Console.WriteLine($"Время: {DateTime.Now}");
         }
     }
